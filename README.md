@@ -6,7 +6,7 @@ Anggota: Syamindera Wahyu Dharmawan, Muhammad Ayyas Attauhida, Sofiyyah, Nasywah
 MoneyTI adalah aplikasi pencatat keuangan berbasis Python yang dirancang untuk membantu mahasiswa mengelola keuangan pribadi dan untuk membantu mahasiswa yang sering tidak tahu ke mana uang sakunya habis karena tidak mencatat pengeluaran. Aplikasi ini digunakan untuk mencatat pemasukan dan pengeluaran sehari-hari, mengelompokkan transaksi berdasarkan kategori kebutuhan, serta memantau batas anggaran agar pengeluaran tidak melebihi jumlah yang telah direncanakan. 
 
 # Tautan Aplikasi:
-https://GANTI-DENGAN-LINK-KALIAN.streamlit.app
+https://moneyti-vu4sldt4h5pu3cbmsayqqu.streamlit.app
 
 ## Fitur
 1. **Pencatatan transaksi** — nama, jenis (pemasukan/pengeluaran), kategori, jumlah; input divalidasi.
